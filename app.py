@@ -370,3 +370,4 @@ elif choice == "Reports":
                     (appt_dict[appt], summary, date)
                 )
                 st.success("Report added successfully!")
+                #ASSIGNMENT COMPLETE
