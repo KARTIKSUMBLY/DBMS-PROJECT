@@ -1,5 +1,8 @@
 # 🏥 PESU Diagnostic Lab Management System
 
+🎓 **Mini Project for DBMS Subject**  
+Built by **Harshith J (PES2UG23CS216)** and **Kartik Bhat Sumbly (PES2UG23CS258)**
+
 A comprehensive Streamlit-based web application for managing a diagnostic laboratory system with full CRUD operations.
 
 ## 📋 Features
